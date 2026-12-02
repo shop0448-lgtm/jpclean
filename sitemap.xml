@@ -4,7 +4,7 @@
 
   <!-- 메인 페이지 -->
   <url>
-    <loc>https://jpclean.kr/</loc>
+    <loc>https://jpclean.co.kr/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -12,28 +12,28 @@
 
   <!-- 키워드 랜딩 페이지 -->
   <url>
-    <loc>https://jpclean.kr/silnae-secha.html</loc>
+    <loc>https://jpclean.co.kr/silnae-secha.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://jpclean.kr/chuljangsecha.html</loc>
+    <loc>https://jpclean.co.kr/chuljangsecha.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://jpclean.kr/eva-cleaning.html</loc>
+    <loc>https://jpclean.co.kr/eva-cleaning.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://jpclean.kr/silnae-cleaning.html</loc>
+    <loc>https://jpclean.co.kr/silnae-cleaning.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -41,7 +41,7 @@
 
   <!-- 프랜차이즈 페이지 -->
   <url>
-    <loc>https://jpclean.kr/jpclean_franchise.html</loc>
+    <loc>https://jpclean.co.kr/jpclean_franchise.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
