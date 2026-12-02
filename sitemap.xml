@@ -39,12 +39,5 @@
     <priority>0.9</priority>
   </url>
 
-  <!-- 프랜차이즈 페이지 -->
-  <url>
-    <loc>https://jpclean.co.kr/jpclean_franchise.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
 
 </urlset>
